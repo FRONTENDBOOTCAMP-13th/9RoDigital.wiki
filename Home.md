@@ -47,7 +47,7 @@
 |:--:|:--:|:--:|:--:|
 | **조장** <br> **정유진** | **스크럼 마스터** <br> **노현수** | **조원** <br> 구성연 | **조원** <br> 신동수 |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yujin0528) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/koo-rogie) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dongsusin) |
-| 📧 [rexample@example.com](mailto:example@example.com) | 📧 [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | 📧 [example@example.com](mailto:example@example.com) | 📧 [example@example.com](mailto:example@example.com) |
+| 📧 [yjjeong0528@gmail.com](mailto:yjjeong0528@gmail.com) | 📧 [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | 📧 [example@example.com](mailto:example@example.com) | 📧 [example@example.com](mailto:example@example.com) |
 | **MBTI** | **MBTI** | **MBTI** | **MBTI** |
 | INFP | INFP | ISFP | INTP |
 | **예시 자기소개** | **예시 자기소개** | **예시 자기소개** | **예시 자기소개** |
