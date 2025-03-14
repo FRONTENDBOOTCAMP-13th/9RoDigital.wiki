@@ -1,20 +1,54 @@
-# ✨ 프로젝트를 소개합니다! ✨
+<div align="center">
 
-🎓 프로젝트 명
+## ✨ 프로젝트를 소개합니다! ✨
+
+### 🎓 프로젝트 명
+
 "밀리의 서제 ui 프로젝트(가칭)"
+<br />
+<br />
 
-📝 프로젝트 소개
+### 📝 프로젝트 소개
+
 "밀리의 서제 ui 프로젝트(가칭)을 구현합니다."
+<br />
+<br />
 
-📅 프로젝트 기간
+### 📅 프로젝트 기간
+
 "2025.03.14 ~ 2025.03.25"
+<br />
+<br />
 
-🛠️ 기술 스택 / 협업 툴
-- 언어 / 스타일링 : html5, css3
-- 프레임워크: vite
-- 디자인: figma
-- 협업: GIT, GITHUBM DISCORD, NOTION
+### 🛠️ 기술 스택 / 협업 툴
 
-## 👥 팀을 소개합니다!
-🚩 팀 명
-"9로 디지털"
+| 분류          | 툴                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **언어**      | ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)                                                                                                 |
+| **개발 환경** | ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)                                                                                                                                                                                      |
+| **협업**      | ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Discord](https://img.shields.io/badge/discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) |
+| **배포**      | ![Netlify](https://img.shields.io/badge/netlify-%2300C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)                                                                                                                                                                                                                                                                                                                               |
+
+## 🧑‍🤝‍🧑 팀을 소개합니다!
+
+[![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/9-1b573873401a807c9a5aec44fa34c7be?pvs=4)
+
+### 📍 팀명
+
+"구로디지털"
+
+## 🔥 팀 목표
+
+"목표 정해요!"
+
+## 👥 팀원 소개  
+
+| ![정유진](  ) | ![노현수](https://via.placeholder.com/100) | ![구성연](https://via.placeholder.com/100) | ![신동수](https://via.placeholder.com/100) |
+|:--:|:--:|:--:|:--:|
+| **조장** <br> **정유진** | **스크럼 마스터** <br> **노현수** | **조원** <br> 구성연 | **조원** <br> 신동수 |
+| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yujin0528) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/koo-rogie) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dongsusin) |
+| 📧 [rexample@example.com](mailto:example@example.com) | 📧 [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | 📧 [example@example.com](mailto:example@example.com) | 📧 [example@example.com](mailto:example@example.com) |
+| **MBTI** | **MBTI** | **MBTI** | **MBTI** |
+| INFP | INFP | ISFP | INTP |
+| **예시 자기소개** | **예시 자기소개** | **예시 자기소개** | **예시 자기소개** |
+</div>
