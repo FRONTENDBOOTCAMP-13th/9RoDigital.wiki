@@ -39,15 +39,15 @@
 | 🐎Build :       | 새로운 라이브러리 또는 패키지 설치 |
 | 🎞src :         | 이미지, 아이콘 등 소스파일 추가 및 수정 |
 
-### Branch 컨벤션
+### 🌿 Branch 컨벤션
 
 - feature/기능/해당 개발자 이름
   - ex: Lion이 header 컴포넌트 기능 개발 시 -> feature/header/Lion
   - 어떤 경우든 현재 브랜치에서는 **관련된 작업**만 하기
 
-### 코딩/파일 네이밍
+### 📁 코드/파일 네이밍
 
-- CSS 코딩 네이밍: Kebab Case
+- CSS 코드 네이밍: Kebab Case
 
   - ex: `user-container`
 
