@@ -43,7 +43,8 @@
 
 ## 👥 팀원 소개  
 
-| ![정유진](https://github.com/user-attachments/assets/4da1ef53-0d63-4595-b26d-11990a390032) | ![노현수](https://github.com/user-attachments/assets/94891b52-ae76-40eb-8ebd-94fc0e9c3031) | ![구성연](https://via.placeholder.com/100) | ![신동수](https://via.placeholder.com/100) |
+| ![정유진](https://github.com/user-attachments/assets/ee26c793-d65b-48f4-926d-9087ea41547a) | ![노현수](https://github.com/user-attachments/assets/c9b8ea41-47fb-4594-8979-570d7742042c) | ![구성연](https://github.com/user-attachments/assets/0a7fffb8-8f77-4987-9ba4-de12b154ab66) | ![신동수](https://github.com/user-attachments/assets/2afd6ca7-c043-4fdb-bc29-4e8e6eae0b05) |
+|---|---|---|---|
 |:--:|:--:|:--:|:--:|
 | **조장** <br> **정유진** | **스크럼 마스터** <br> **노현수** | **팀원** <br> 구성연 | **팀원** <br> 신동수 |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yujin0528) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/koo-rogie) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dongsusin) |
