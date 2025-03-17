@@ -47,8 +47,7 @@
 |:--:|:--:|:--:|:--:|
 | **조장** <br> **정유진** | **스크럼 마스터** <br> **노현수** | **팀원** <br> 구성연 | **팀원** <br> 신동수 |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yujin0528) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/koo-rogie) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dongsusin) |
-| 📧 [yjjeong0528@gmail.com](mailto:yjjeong0528@gmail.com) | 📧 [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | 📧 [rn5184@naver.com](mailto:rn5184@naver.com) | 📧 [auroratime020715@gmail.com](mailto:example@example.com) |
-| **MBTI** | **MBTI** | **MBTI** | **MBTI** |
+| [yjjeong0528@gmail.com](mailto:yjjeong0528@gmail.com) | [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [rn5184@naver.com](mailto:rn5184@naver.com) | [auroratime020715@gmail.com](mailto:example@example.com) |
 | INFP | INFP | ISFP | INTP |
 | **팀 멤버들과의 협력, UIUX 중심으로 진행한 프로젝트입니다. 9로디지털조 화이팅ʕ •ᴥ•ʔ** | **결과보다는 과정에 집중해서 프로젝트를 잘 마무리했으면 좋겠습니다. 다들 파이팅 해요!!** | **하고 싶은 말** | **하고 싶은 말** |
 
