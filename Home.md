@@ -60,8 +60,8 @@
 |----|----|----|----|----|----|----|
 |    |    |    |    |    |    | 1  |
 | 2  | 3  | 4  | 5  | 6  | 7  | 8  |
-| 9  | 10 | 11 | 12 | 13 | [14](/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.14-‐--First-Scrum.md) | 15 |
-| 16 | [17](/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.17-‐--Sprint.md) | 18 | 19 | 20 | 21 | 22 |
+| 9  | 10 | 11 | 12 | 13 | [14](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.14-%E2%80%90--First-Scrum) | 15 |
+| 16 | [17](https://github.com/FRONTENDBOOTCAMP-13th/9RoDigital/wiki/📆-2025.03.17-%E2%80%90--Sprint) | 18 | 19 | 20 | 21 | 22 |
 | 23 | 24 | 25 | 26 | 27 | 28 | 29 |
 | 30 | 31 |    |    |    |    |    |
 
