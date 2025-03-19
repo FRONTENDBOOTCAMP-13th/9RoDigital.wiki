@@ -1,5 +1,7 @@
 <div align="center">
 
+![윌리의 서재](https://github.com/user-attachments/assets/c6590285-3d57-42a9-870c-ec17c51d27ad)
+
 ## ✨ 프로젝트를 소개합니다! ✨
 
 ### 🎓 프로젝트 명
