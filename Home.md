@@ -41,7 +41,7 @@
 
 ## 🔥 팀 목표
 
-"목표 정해요!"
+"애자일하게 달려봅시다!"
 
 ## 👥 팀원 소개  
 
@@ -51,7 +51,7 @@
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yujin0528) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/koo-rogie) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dongsusin) |
 | [yjjeong0528@gmail.com](mailto:yjjeong0528@gmail.com) | [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [rn5184@naver.com](mailto:rn5184@naver.com) | [auroratime020715@gmail.com](mailto:example@example.com) |
 | INFP | INFP | ISFP | INTP |
-| **팀 멤버들과의 협력, UIUX 중심으로 진행한 프로젝트입니다. 9로디지털조 화이팅ʕ •ᴥ•ʔ** | **결과보다는 과정에 집중해서 프로젝트를 잘 마무리했으면 좋겠습니다. 다들 파이팅 해요!!** | **팀원들과 원활하게 협업하며, 팀 규칙을 준수하며 최선을 다하는 사람입니다! 다들 화이팅!!! 🚀** | **하고 싶은 말** |
+| **팀 멤버들과의 협력, UIUX 중심으로 진행한 프로젝트입니다. 9로디지털조 화이팅ʕ •ᴥ•ʔ** | **결과보다는 과정에 집중해서 프로젝트를 잘 마무리했으면 좋겠습니다. 다들 파이팅 해요!!** | **팀원들과 원활하게 협업하며, 팀 규칙을 준수하며 최선을 다하는 사람입니다! 다들 화이팅!!! 🚀** | **다같이 협력하며 규칙을 준수해서 프로젝트를 마무리했으면 좋겠습니다 화이팅입니다.** |
 
 
 ## 데일리 스크럼
