@@ -47,7 +47,7 @@
 
 | ![정유진](https://github.com/user-attachments/assets/ee26c793-d65b-48f4-926d-9087ea41547a) | ![노현수](https://github.com/user-attachments/assets/c9b8ea41-47fb-4594-8979-570d7742042c) | ![구성연](https://github.com/user-attachments/assets/0a7fffb8-8f77-4987-9ba4-de12b154ab66) | ![신동수](https://github.com/user-attachments/assets/78175bcf-6776-4b7a-ac3a-f5bc76f9fbb6) |
 |:--:|:--:|:--:|:--:|
-| **정유진** </br > **팀장** | **노현수** <br /> **스크럼 마스터** | **구성연** <br /> **팀원** | **신동수** <br /> **팀원** |
+| **정유진** <br /> **팀장** | **노현수** <br /> **스크럼 마스터** | **구성연** <br /> **팀원** | **신동수** <br /> **팀원** |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yujin0528) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/koo-rogie) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dongsusin) |
 | [yjjeong0528@gmail.com](mailto:yjjeong0528@gmail.com) | [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [rn5184@naver.com](mailto:rn5184@naver.com) | [auroratime020715@gmail.com](mailto:example@example.com) |
 | INFP | INFP | ISFP | INTP |
